@@ -857,18 +857,17 @@
                 <p>The code is public and still changing. Start with the installer and technical docs for setup, explore Core and its service boundaries, then use the Runtime, Client and Memory references to understand the current API and agent stack.</p>
                 <div class="hero-actions" style="margin-top:25px">
                   <a class="button button-primary" href="https://github.com/ARC-V2-AI/core" target="_blank" rel="noreferrer">Explore Core <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-                  <a class="button button-secondary" href="https://github.com/ARC-V2-AI/.github/blob/main/docs/BUILDING-A-SERVICE.md" target="_blank" rel="noreferrer">Read the service guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg></a>
+                  <a class="button button-secondary" href="https://arc-v2-ai.github.io/ARC-V2-Docs/" target="_blank" rel="noreferrer">Technical docs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg></a>
                 </div>
               </div>
               <div class="code-card">
                 <div class="code-top"><span><span class="code-dots"><i></i><i></i><i></i></span> quick start</span><span>shell</span></div>
-                <div class="code-body"><span class="comment"># Install the ARC V2 Core CLI</span>
-<span class="cmd">uv tool install git+https://github.com/ARC-V2-AI/core.git</span>
-
-<span class="comment"># Start ARC</span>
-<span class="cmd">arc</span></div>
+                <div class="code-body"><span class="comment"># Download and review the ARC V2 installer</span>
+<span class="cmd">curl -fsSLo install.sh https://raw.githubusercontent.com/ARC-V2-AI/installer/main/install.sh</span>
+<span class="cmd">less install.sh</span>
+<span class="cmd">bash install.sh</span></div>
                 <div style="display:flex;justify-content:flex-end;padding:0 13px 13px"><button class="copy-command" id="copy-command" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span>Copy install command</span></button></div>
-                <div class="install-note"><strong>Core only.</strong> This installs the ARC V2 Core CLI, not a complete agent setup. Services such as inference still need to be installed separately. A guided installer is on my list.</div>
+                <div class="install-note"><strong>Bootstrap and service selection.</strong> ARCI installs Core and then offers the official Registry catalog through Forge. Inference models and their configuration are separate. Review downloaded scripts before executing them; the bootstrap is not cryptographically signed.</div>
               </div>
             </div>
             <div class="start-footnote">ARC V2 is a work in progress. Commands, interfaces and implementation details may change as I build and refine it.</div>
@@ -988,7 +987,7 @@
       }
 
       const copyButton = document.getElementById('copy-command');
-      const command = 'uv tool install git+https://github.com/ARC-V2-AI/core.git';
+      const command = 'curl -fsSLo install.sh https://raw.githubusercontent.com/ARC-V2-AI/installer/main/install.sh\\nless install.sh\\nbash install.sh';
       copyButton.addEventListener('click', async () => {
         const label = copyButton.querySelector('span');
         try {
