@@ -987,7 +987,7 @@
       }
 
       const copyButton = document.getElementById('copy-command');
-      const command = 'curl -fsSLo install.sh https://raw.githubusercontent.com/ARC-V2-AI/installer/main/install.sh\\nless install.sh\\nbash install.sh';
+      const command = 'curl -fsSLo install.sh https://raw.githubusercontent.com/ARC-V2-AI/installer/main/install.sh\nless install.sh\nbash install.sh';
       copyButton.addEventListener('click', async () => {
         const label = copyButton.querySelector('span');
         try {
