@@ -1,0 +1,33 @@
+/* ARC V2 Forge — source design tokens. */
+:root,
+[data-theme="forge-dark"] {
+  color-scheme: dark;
+  --arc-color-bg-canvas:#141311; --arc-color-bg-surface-1:#1D1A16; --arc-color-bg-surface-2:#25211C; --arc-color-bg-surface-3:#302A23; --arc-color-bg-inset:#100F0D;
+  --arc-color-border-default:#383129; --arc-color-border-strong:#514538; --arc-color-border-accent:#D99A66;
+  --arc-color-text-primary:#F2E9DC; --arc-color-text-secondary:#B9AA98; --arc-color-text-muted:#A09283; --arc-color-text-disabled:#817568;
+  --arc-color-accent:#D99A66; --arc-color-accent-hover:#E5AD7F; --arc-color-accent-pressed:#B9774E; --arc-color-accent-subtle:#39271C; --arc-color-accent-on:#171411;
+  --arc-color-success:#A7C6A7; --arc-color-success-bg:#202B22; --arc-color-warning:#E3C17B; --arc-color-warning-bg:#312819; --arc-color-error:#E4A096; --arc-color-error-bg:#33201E; --arc-color-info:#9DBBD0; --arc-color-info-bg:#1E2A33; --arc-color-running:#D99A66; --arc-color-running-bg:#39271C;
+  --arc-color-code-default:#D8CFC2; --arc-color-code-comment:#9A8D80; --arc-color-code-keyword:#C7A2C0; --arc-color-code-string:#C5B28D; --arc-color-code-number:#D9A36E; --arc-color-code-function:#A8BDD0; --arc-color-code-type:#D99A66; --arc-color-code-operator:#B9AA98;
+  --arc-font-sans:"Geist Sans",Inter,ui-sans-serif,system-ui,sans-serif; --arc-font-mono:"Geist Mono","JetBrains Mono",ui-monospace,SFMono-Regular,monospace;
+  --arc-radius-xs:3px; --arc-radius-sm:5px; --arc-radius-md:8px; --arc-radius-lg:12px; --arc-radius-xl:16px; --arc-radius-full:999px;
+  --arc-space-1:4px; --arc-space-2:8px; --arc-space-3:12px; --arc-space-4:16px; --arc-space-5:20px; --arc-space-6:24px; --arc-space-8:32px; --arc-space-10:40px; --arc-space-12:48px; --arc-space-16:64px;
+  --arc-motion-fast:100ms; --arc-motion-standard:160ms; --arc-motion-emphasis:240ms; --arc-motion-reveal:420ms;
+  --arc-ease-standard:cubic-bezier(.2,0,0,1); --arc-ease-enter:cubic-bezier(0,0,.2,1); --arc-ease-exit:cubic-bezier(.4,0,1,1);
+  --arc-shadow-overlay:0 8px 24px rgb(0 0 0 / 24%); --arc-focus-ring:0 0 0 2px rgb(217 154 102 / 25%);
+}
+[data-theme="forge-light"] {
+  color-scheme:light;
+  --arc-color-bg-canvas:#F3F0EA; --arc-color-bg-surface-1:#FAF8F3; --arc-color-bg-surface-2:#FFFFFF; --arc-color-bg-surface-3:#EAE4DA; --arc-color-bg-inset:#E7E1D8;
+  --arc-color-border-default:#DED6CA; --arc-color-border-strong:#C8BBAA; --arc-color-border-accent:#975A35;
+  --arc-color-text-primary:#25211C; --arc-color-text-secondary:#62594F; --arc-color-text-muted:#72685E; --arc-color-text-disabled:#81776C;
+  --arc-color-accent:#975A35; --arc-color-accent-hover:#82492D; --arc-color-accent-pressed:#704027; --arc-color-accent-subtle:#F1E3D7; --arc-color-accent-on:#FFFFFF;
+  --arc-color-success:#426E4C; --arc-color-success-bg:#E7F0E7; --arc-color-warning:#80591A; --arc-color-warning-bg:#F5ECD8; --arc-color-error:#9A443D; --arc-color-error-bg:#F5E5E3; --arc-color-info:#3D6988; --arc-color-info-bg:#E6EFF5; --arc-color-running:#975A35; --arc-color-running-bg:#F1E3D7;
+  --arc-color-code-default:#3C352E; --arc-color-code-comment:#72685E; --arc-color-code-keyword:#805D7A; --arc-color-code-string:#75633C; --arc-color-code-number:#975A35; --arc-color-code-function:#4F708A; --arc-color-code-type:#975A35; --arc-color-code-operator:#62594F;
+  --arc-shadow-overlay:0 8px 24px rgb(49 38 26 / 14%); --arc-focus-ring:0 0 0 2px rgb(151 90 53 / 20%);
+}
+.arc-panel{color:var(--arc-color-text-primary);background:var(--arc-color-bg-surface-1);border:1px solid var(--arc-color-border-default);border-radius:var(--arc-radius-md)}
+.arc-button-primary{color:var(--arc-color-accent-on);background:var(--arc-color-accent);border:1px solid transparent;border-radius:var(--arc-radius-sm);transition:background var(--arc-motion-fast) var(--arc-ease-standard)}
+.arc-button-primary:hover{background:var(--arc-color-accent-hover)}
+.arc-button-primary:active{background:var(--arc-color-accent-pressed)}
+.arc-focusable:focus-visible{outline:2px solid var(--arc-color-border-accent);outline-offset:2px;box-shadow:var(--arc-focus-ring)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
