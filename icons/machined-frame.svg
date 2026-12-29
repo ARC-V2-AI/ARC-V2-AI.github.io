@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <title>ARC Forge — Machined Frame</title>
+  <path d="M11 5.8h26L42.2 11v26L37 42.2H11L5.8 37V11L11 5.8Z" stroke="#D99A66" stroke-width="2.4" stroke-linejoin="miter"/>
+  <path d="M15 12.8h18l2.2 2.2v18l-2.2 2.2H15l-2.2-2.2V15l2.2-2.2Z" stroke="#D99A66" stroke-width="1.5" stroke-linejoin="miter"/>
+  <rect x="20" y="20" width="8" height="8" fill="#D99A66"/>
+</svg>
